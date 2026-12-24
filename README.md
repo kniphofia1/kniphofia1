@@ -1,35 +1,29 @@
-# kniphofia1
+# Kniphofia
 
-关注 AI Agent 与 Skill 工作流、课程资料自动化、本地优先学习工具，以及全栈协作与插件开发。  
-I work on AI agent and skill workflows, course material automation, local-first learning tools, and full-stack and plugin development.
+Building AI tools for learning, research, and knowledge work.
 
-## 代表项目 / Projects
+## Selected Work
 
-### [fudan-courseflow](https://github.com/kniphofia1/fudan-courseflow) · Python
+### [Coursive](https://github.com/WALKERKILLER/Coursive)
 
-增量下载复旦 eLearning（Canvas）课件，转写 iCourse 录课，支持中文语音识别、AI 摘要和 Docker / NAS 归档。  
-Incrementally downloads Fudan eLearning (Canvas) course materials and transcribes iCourse recordings, with Chinese speech recognition, AI summaries, and Docker / NAS archiving.
+Core contributor · 75 merged PRs · 2026 复旦大学「未来智造智能体大赛」金奖
 
-### [coursive-course-tutor](https://github.com/kniphofia1/coursive-course-tutor) · JavaScript
+本地优先的无限学习画布。将录课视频、转写文本、课件 PDF 与手写笔迹整合在同一知识空间，让 AI 在完整的课程上下文中协助阅读、理解与复习。
 
-基于本地课程资料的伴学插件，支持交互讲解、选择题和简答题评分，并可回看评分依据。已上架 Coursive 官方插件库。  
-A tutor plugin that uses local course materials for interactive explanations and grades multiple-choice and short-answer questions with reviewable scoring rationale. Available in the official Coursive plugin library.
+### [Paper2Data](https://paper2data.kniplab.com) · [Methods & Demo](https://github.com/kniphofia1/paper2data)
 
-## 开源贡献 / Open Source Contributions
+Creator
 
-### [Coursive](https://github.com/WALKERKILLER/Coursive) · 9 个已合并 PR / 9 merged PRs
+面向同版纸质问卷的批量识别与结构化导出工具，无需专用答题卡。导入扫描 PDF 或图片，按模板批量提取字段，支持原图与识别结果左右逐页对照复核，每份问卷导出为 Excel 的一行。
 
-- 小 C 管理课件与画布 / Course material and canvas actions with 小 C [#68](https://github.com/WALKERKILLER/Coursive/pull/68)
-- 统一 PDF 阅读、手写与卡片交互 / Unified PDF reading, ink, and card interactions [#66](https://github.com/WALKERKILLER/Coursive/pull/66)
-- 共享文件夹课程同步 / Course sync via shared folders [#64](https://github.com/WALKERKILLER/Coursive/pull/64)
-- 截图持久化、课程引用与选区修复 / Persistent screenshots, course references, and selection fixes [#31](https://github.com/WALKERKILLER/Coursive/pull/31)
+### [Fudan CourseFlow](https://github.com/kniphofia1/fudan-courseflow)
 
-### [coursive-plugins](https://github.com/WALKERKILLER/coursive-plugins) · 2 个已合并 PR / 2 merged PRs
+Creator
 
-- 将 Course Tutor 加入插件索引 / Added Course Tutor to the plugin index [#8](https://github.com/WALKERKILLER/coursive-plugins/pull/8)
-- 支持 UIS 动态口令并恢复 iCourse 订阅续期 / UIS one-time passwords and restored iCourse subscription renewal [#4](https://github.com/WALKERKILLER/coursive-plugins/pull/4)
+复旦课程资料与录课自动化归档管线。定时同步 eLearning（Canvas）课件，在本地完成 iCourse 录课语音转写并生成 AI 摘要，支持 Docker / NAS 无人值守运行。
 
-### [Look-Tongji-Notes](https://github.com/WALKERKILLER/Look-Tongji-Notes) · 2 个已合并 PR / 2 merged PRs
+### [Course Tutor](https://github.com/kniphofia1/coursive-course-tutor)
 
-- 本地学习空间、手写与课程文件夹同步 / Local study workspace, handwriting, and course folder sync [#32](https://github.com/WALKERKILLER/Look-Tongji-Notes/pull/32)
-- 改进画布操作、触控与触控笔交互 / Refined canvas controls and touch and stylus interactions [#38](https://github.com/WALKERKILLER/Look-Tongji-Notes/pull/38)
+Creator · Official Coursive Plugin
+
+基于本地课程资料的 Coursive 伴学插件。围绕当前课件与转写内容提供交互讲解、随堂出题与简答题逐句引文核验批改，已上架官方插件库。
